@@ -1,0 +1,47 @@
+﻿
+
+@page
+@model WebApplication1.Pages.Product.CreateModel
+
+<h2>Add Product</h2>
+
+<form method="post">
+
+    <div>
+        <label>Product Name</label>
+        <input asp-for="Product.PName" />
+    </div>
+
+    <br />
+
+    <div>
+        <label>Model</label>
+        <input asp-for="Product.PModel" />
+    </div>
+
+    <br />
+
+    <div>
+        <label>Code</label>
+        <input asp-for="Product.PCode" />
+    </div>
+
+    <br />
+
+    <div>
+        <label>Quantity</label>
+        <input asp-for="Product.PQuntity" />
+    </div>
+
+    <br />
+
+    <div>
+        <label>Price</label>
+        <input asp-for="Product.PPrice" />
+    </div>
+
+    <br />
+
+    <button type="submit">Submit</button>
+
+</form>
